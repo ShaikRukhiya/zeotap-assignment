@@ -1,0 +1,14 @@
+Prompt 1:
+Build a durable execution engine in Go with Step[T] primitive using SQLite persistence.
+
+Prompt 2:
+Add sequence id / logical clock handling so step keys are unique across loops.
+
+Prompt 3:
+Handle concurrency with errgroup and ensure SQLite writes are thread-safe.
+
+Prompt 4:
+Create an employee onboarding workflow example with sequential and parallel steps.
+
+Prompt 5:
+Create README documentation explaining design decisions, zombie step handling, and durability proof.
